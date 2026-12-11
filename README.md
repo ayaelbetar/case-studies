@@ -27,7 +27,7 @@ I work between product, engineering and QA:
 | 6 | ["My choices don't show on Home"](case-studies/06-data-debugging-personalisation.md) | Data debugging, SQL, personalisation |
 | 7 | [Weekly Parent Report, end to end](case-studies/07-weekly-parent-report.md) | Full-stack feature, notifications, email, experiments |
 | 8 | [A new onboarding for new parents](case-studies/08-long-onboarding.md) | Product flow, idempotent APIs, large-change delivery |
-| 9 | [Subscriptions: annual plan, trial experiment, account safety](case-studies/09-subscriptions-and-experiments.md) | In-app purchases, A/B testing, security |
+| 9 | [Subscriptions: annual plan and trial experiment](case-studies/09-subscriptions-and-experiments.md) | In-app purchases, A/B testing |
 | 10 | [iPad app frozen and killed after rotating](case-studies/10-ipad-rotation-deadlock.md) | Native iOS debugging, concurrency |
 
 ## Tools
