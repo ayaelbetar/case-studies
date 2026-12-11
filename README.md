@@ -2,7 +2,7 @@
 
 Case studies from my work on a **children's reading app**: a React Native app for iOS and Android (Arabic first, RTL) with a Ruby on Rails backend.
 
-Each case study covers the user problem, how I found the root cause, what we tried, what shipped, and what I learned. They contain no proprietary code, internal links, user data or business figures. Small code snippets are generic examples I wrote for this page.
+Each case study covers the user problem, how I found the root cause, what was tried, the fix and its status, and what I learned. They contain no proprietary code, internal links, user data or business figures. Small code snippets are generic examples I wrote for this page.
 
 ## What I do
 
@@ -29,7 +29,8 @@ I work between product, engineering and QA:
 | 8 | [A new onboarding for new parents](case-studies/08-long-onboarding.md) | Product flow, idempotent APIs, large-change delivery |
 | 9 | [Subscriptions: annual plan and trial experiment](case-studies/09-subscriptions-and-experiments.md) | In-app purchases, A/B testing |
 | 10 | [iPad app frozen and killed after rotating](case-studies/10-ipad-rotation-deadlock.md) | Native iOS debugging, concurrency |
+| 11 | [Quality practices on the project](case-studies/11-quality-practices.md) | Flaky tests, performance budgets, accessibility, E2E proof, AI review |
 
 ## Tools
 
-React Native, TypeScript, React Native Skia, Reanimated, Ruby on Rails, PostgreSQL, RSpec, App Store and Google Play billing, Firebase Remote Config and A/B Testing, CircleCI, GitLab CI, Fastlane, TestFlight, Firebase App Distribution, Jest, ESLint, Metabase (SQL), Jira, patch-package, iOS crash logs, ffmpeg and OpenCV for video analysis.
+React Native, TypeScript, React Native Skia, Reanimated, Ruby on Rails, PostgreSQL, RSpec, App Store and Google Play billing, Firebase Remote Config and A/B Testing, CircleCI, GitLab CI, Fastlane, TestFlight, Firebase App Distribution, Jest, ESLint, Metabase (SQL), Jira, patch-package, iOS crash logs, Maestro (E2E), ffmpeg and OpenCV for video analysis.
